@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test index</title>
+</head>
+
+<body>
+  <div>
+    <h1>SQL Operations</h1>
+
+    <section>
+      <h2>Post Operation - Registrar Candidato</h2>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+      <label for="status">Status:</label><br>
+      <select id="status" name="status">
+        <option value="active">active</option>
+        <option value="inactive">inactive</option>
+      </select><br><br>
+      <label for="certifications">Certifications:</label><br>
+      <input type="text" id="certifications" name="certifications"><br><br>
+      <button id="postBtn">Send</button>
+      <p id="postSqlResult"></p>
+      <br>
+      <p>________________________________________________________________________________</p>
+    </section>
+
+
+    <section>
+      <h2>Get All Entries</h2>
+      <button id="getAllBtn">Get All</button>
+      <ul id="getAllResult"></ul>
+      <br>
+    </section>
+
+    <section>
+      <p>________________________________________________________________________________</p>
+      <h2>Get Entry by ID</h2>
+      <label for="id">id:</label><br>
+      <input type="text" id="id" name="id" required><br>
+      <button id="getOneBtn">Send</button>
+      <ul id="getOneResult"></ul>
+      <br>
+    </section>
+
+    <section>
+      <p>________________________________________________________________________________</p>
+      <h2>Post Operation - Registrar Postulación</h2>
+      <label for="user_id">User ID:</label><br>
+      <input type="number" id="user_id" name="user_id" required><br><br>
+      <label for="job_offer_id">Job Offer ID:</label><br>
+      <input type="number" id="job_offer_id" name="job_offer_id" required><br><br>
+      <button id="postularBtn">Send</button>
+      <p id="postularSqlResult"></p>
+      <br>
+    </section>
+
+    <section>
+      <p>________________________________________________________________________________</p>
+      <h2>Get Estado Postulación</h2>
+      <label for="postulacion_id">Postulacion ID:</label><br>
+      <input type="text" id="postulacion_id" name="postulacion_id" required><br>
+      <button id="consultarBtn">Send</button>
+      <p id="consultarSqlResult"></p>
+    </section>
+
+  </div>
+
+  <script src="./js/sql.js"></script>
+</body>
+
+</html>
